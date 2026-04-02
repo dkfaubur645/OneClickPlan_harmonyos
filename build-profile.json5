@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "D:/guangon/HSD/Keep Key/一键计划证书.p12",
+          "storePassword": "0000001DDC3E2D38519A7BC7D6E731408160B0F5B636F2C0ECB83D31449DEA37DA312C0CDEF161FA7BB8961A2F",
+          "keyAlias": "OneClickPlan_Key",
+          "keyPassword": "0000001D758ADF2B2060B5FD3ED3E1C8F914C88D279461A7151660BA9517E4A1B2D0E01D6C1D25B8BC31E91392",
+          "signAlg": "SHA256withECDSA",
+          "profile": "D:/guangon/HSD/Keep Key/一键计划ProfileRelease.p7b",
+          "certpath": "D:/guangon/HSD/Keep Key/一键计划证书.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.0(20)",
+        "compatibleSdkVersion": "6.0.0(20)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

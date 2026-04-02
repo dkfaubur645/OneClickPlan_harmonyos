@@ -1,0 +1,598 @@
+{
+  "version": "1.0",
+  "updateTime": "2025-01-15",
+  "tasks": [
+    {
+      "type": "WORD",
+      "category": "高频词",
+      "tasks": [
+        {
+          "id": "word_001",
+          "title": "4个高频词",
+          "content": ["abandon", "absorb", "abundant", "accelerate"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_002",
+          "title": "4个高频词",
+          "content": ["accommodate", "accomplish", "accumulate", "accurate"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_003",
+          "title": "4个高频词",
+          "content": ["acknowledge", "acquire", "adapt", "adjust"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_004",
+          "title": "4个高频词",
+          "content": ["administer", "advocate", "affect", "afford"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_005",
+          "title": "4个高频词",
+          "content": ["agency", "agenda", "aggressive", "allocate"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_006",
+          "title": "4个高频词",
+          "content": ["alter", "alternative", "ambiguous", "ambitious"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_007",
+          "title": "4个高频词",
+          "content": ["analogy", "analyze", "annual", "anticipate"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_008",
+          "title": "4个高频词",
+          "content": ["apparent", "appeal", "appearance", "applicable"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_009",
+          "title": "4个高频词",
+          "content": ["applicant", "appreciate", "approach", "appropriate"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_010",
+          "title": "4个高频词",
+          "content": ["approximate", "arbitrary", "archive", "aspect"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_011",
+          "title": "4个高频词",
+          "content": ["assess", "assign", "assist", "associate"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_012",
+          "title": "4个高频词",
+          "content": ["assume", "assure", "attach", "attain"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_013",
+          "title": "4个高频词",
+          "content": ["attempt", "attend", "attribute", "authority"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_014",
+          "title": "4个高频词",
+          "content": ["automate", "available", "average", "avoid"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_015",
+          "title": "4个高频词",
+          "content": ["background", "balance", "barrier", "behavior"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_016",
+          "title": "4个高频词",
+          "content": ["beneficial", "benefit", "biology", "boost"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_017",
+          "title": "4个高频词",
+          "content": ["bottle", "bounce", "branch", "breakthrough"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_018",
+          "title": "4个高频词",
+          "content": ["broadcast", "budget", "bureaucracy", "burden"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_019",
+          "title": "4个高频词",
+          "content": ["calculate", "campaign", "cancel", "capacity"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_020",
+          "title": "4个高频词",
+          "content": ["capture", "career", "careful", "cascade"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_021",
+          "title": "4个高频词",
+          "content": ["category", "cautious", "celebrate", "challenge"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_022",
+          "title": "4个高频词",
+          "content": ["chamber", "champion", "channel", "chapter"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_023",
+          "title": "4个高频词",
+          "content": ["character", "characteristic", "charge", "chart"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_024",
+          "title": "4个高频词",
+          "content": ["charter", "chemical", "chief", "choice"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_025",
+          "title": "4个高频词",
+          "content": ["circumstance", "cite","civil", "claim"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_026",
+          "title": "4个高频词",
+          "content": ["clarify", "clash", "classic", "classify"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_027",
+          "title": "4个高频词",
+          "content": ["clause", "clear", "client", "clinical"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_028",
+          "title": "4个高频词",
+          "content": ["climate", "climb", "close", "coaching"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_029",
+          "title": "4个高频词",
+          "content": ["collapse", "collect", "colonial", "color"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        },
+        {
+          "id": "word_030",
+          "title": "4个高频词",
+          "content": ["combine", "command", "comment", "commercial"],
+          "duration": 120,
+          "description": "每天4个，30天掌握120个高频词"
+        }
+      ]
+    },
+    {
+      "type": "STRETCH",
+      "category": "肩颈放松",
+      "tasks": [
+        {
+          "id": "stretch_001",
+          "title": "肩颈1分钟",
+          "content": ["左右转头各5次", "上下点头各5次"],
+          "duration": 60,
+          "description": "久坐办公必备，快速缓解肩颈疲劳"
+        },
+        {
+          "id": "stretch_002",
+          "title": "眼睛放松1分钟",
+          "content": ["闭眼休息10秒", "远近焦点切换10次", "眨眼20次"],
+          "duration": 60,
+          "description": "20-20-20法则，保护视力"
+        },
+        {
+          "id": "stretch_003",
+          "title": "手臂伸展1分钟",
+          "content": ["双手向上伸展10次", "左右侧腰拉伸各5次"],
+          "duration": 60,
+          "description": "缓解久坐导致的腰背紧张"
+        },
+        {
+          "id": "stretch_004",
+          "title": "手腕放松1分钟",
+          "content": ["手腕画圈10次", "手指张开握紧10次"],
+          "duration": 60,
+          "description": "预防鼠标手，键盘手"
+        },
+        {
+          "id": "stretch_005",
+          "title": "腿部活动1分钟",
+          "content": ["踮脚尖10次", "脚踝画圈各5次"],
+          "duration": 60,
+          "description": "促进下肢血液循环"
+        }
+      ]
+    },
+    {
+      "type": "STRETCH",
+      "category": "全身活动",
+      "tasks": [
+        {
+          "id": "stretch_006",
+          "title": "全身拉伸2分钟",
+          "content": ["颈部侧拉伸各15秒", "手臂伸展15秒", "前屈15秒", "腿部后侧拉伸15秒"],
+          "duration": 120,
+          "description": "全面唤醒身体，提升精神状态"
+        },
+        {
+          "id": "stretch_007",
+          "title": "晨间唤醒2分钟",
+          "content": ["床上伸展10次", "腹式呼吸5次", "翻身起床"],
+          "duration": 120,
+          "description": "起床后的活力启动"
+        },
+        {
+          "id": "stretch_008",
+          "title": "久坐放松2分钟",
+          "content": ["座椅转腰左右各5次", "肩膀耸动10次", "背部挺直5秒保持3次"],
+          "duration": 120,
+          "description": "工作间隙的快速放松"
+        },
+        {
+          "id": "stretch_009",
+          "title": "睡前放松2分钟",
+          "content": ["腿部靠墙5秒", "蝴蝶式开合10次", "仰卧脊柱扭转各10秒"],
+          "duration": 120,
+          "description": "帮助入睡，提高睡眠质量"
+        },
+        {
+          "id": "stretch_010",
+          "title": "提神醒脑2分钟",
+          "content": ["头部画圈5次", "拍打头皮20次", "搓热双手捂眼睛"],
+          "duration": 120,
+          "description": "下午犯困时的提神神器"
+        }
+      ]
+    },
+    {
+      "type": "KNOWLEDGE",
+      "category": "冷知识",
+      "tasks": [
+        {
+          "id": "knowledge_001",
+          "title": "3个冷知识",
+          "content": [
+            "章鱼有3颗心脏",
+            "香蕉是浆果，草莓不是",
+            "北极熊的毛其实是透明的"
+          ],
+          "duration": 60,
+          "description": "每天3个冷知识，聊天更有料"
+        },
+        {
+          "id": "knowledge_002",
+          "title": "3个冷知识",
+          "content": [
+            "人一年呼吸大约1亿次",
+            "蜂蜜永远不会变质",
+            "月亮正在慢慢远离地球"
+          ],
+          "duration": 60,
+          "description": "每天3个冷知识，聊天更有料"
+        },
+        {
+          "id": "knowledge_003",
+          "title": "3个冷知识",
+          "content": [
+            "长颈鹿每天只睡2小时",
+            "蜗牛可以睡3年",
+            "猫头鹰是唯一能看蓝色的鸟"
+          ],
+          "duration": 60,
+          "description": "每天3个冷知识，聊天更有料"
+        },
+        {
+          "id": "knowledge_004",
+          "title": "3个冷知识",
+          "content": [
+            "人类大脑的存储容量约为100TB",
+            "水星上一天等于地球的59天",
+            "人体内细菌数量是细胞数量的10倍"
+          ],
+          "duration": 60,
+          "description": "每天3个冷知识，聊天更有料"
+        },
+        {
+          "id": "knowledge_005",
+          "title": "3个冷知识",
+          "content": [
+            "达芬奇画蒙娜丽莎花了16年",
+            "泰坦尼克号沉没时，船上有3000多具尸体",
+            "世界上最小的国家只有1个人"
+          ],
+          "duration": 60,
+          "description": "每天3个冷知识，聊天更有料"
+        },
+        {
+          "id": "knowledge_006",
+          "title": "3个冷知识",
+          "content": [
+            "打火机比火柴更早发明",
+            "蓝鲸的心脏重达400公斤",
+            "日本有超过6000个岛屿"
+          ],
+          "duration": 60,
+          "description": "每天3个冷知识，聊天更有料"
+        },
+        {
+          "id": "knowledge_007",
+          "title": "3个冷知识",
+          "content": [
+            "企鹅会单腿站立保暖",
+            "人体最大的器官是皮肤",
+            "菠萝的生长需要2年"
+          ],
+          "duration": 60,
+          "description": "每天3个冷知识，聊天更有料"
+        },
+        {
+          "id": "knowledge_008",
+          "title": "3个冷知识",
+          "content": [
+            "变色龙的舌头比身体还长",
+            "河马跑得比人快",
+            "蜗牛有25000颗牙齿"
+          ],
+          "duration": 60,
+          "description": "每天3个冷知识，聊天更有料"
+        },
+        {
+          "id": "knowledge_009",
+          "title": "3个冷知识",
+          "content": [
+            "金星上一天比一年长",
+            "云看起来很轻，实际很重",
+            "虾的心脏在头部"
+          ],
+          "duration": 60,
+          "description": "每天3个冷知识，聊天更有料"
+        },
+        {
+          "id": "knowledge_010",
+          "title": "3个冷知识",
+          "content": [
+            "辣不是味道，是痛觉",
+            "人的胃每3天更新一次",
+            "钻石在太阳下会燃烧"
+          ],
+          "duration": 60,
+          "description": "每天3个冷知识，聊天更有料"
+        }
+      ]
+    },
+    {
+      "type": "KNOWLEDGE",
+      "category": "历史典故",
+      "tasks": [
+        {
+          "id": "knowledge_011",
+          "title": "2个历史典故",
+          "content": [
+            "【围魏救赵】孙膑用围攻魏国都城来解救赵国的策略",
+            "【卧薪尝胆】越王勾践忍辱负重，最终复仇吴国"
+          ],
+          "duration": 60,
+          "description": "每天2个历史典故，出口成章"
+        },
+        {
+          "id": "knowledge_012",
+          "title": "2个历史典故",
+          "content": [
+            "【纸上谈兵】赵括只会空谈兵法，缺乏实战经验",
+            "【负荆请罪】廉颇背着荆条向蔺相如请罪"
+          ],
+          "duration": 60,
+          "description": "每天2个历史典故，出口成章"
+        },
+        {
+          "id": "knowledge_013",
+          "title": "2个历史典故",
+          "content": [
+            "【破釜沉舟】项羽断绝后路，激励士气",
+            "【四面楚歌】项羽被刘邦军队包围的困境"
+          ],
+          "duration": 60,
+          "description": "每天2个历史典故，出口成章"
+        },
+        {
+          "id": "knowledge_014",
+          "title": "2个历史典故",
+          "content": [
+            "【程门立雪】杨时拜访程颐，在雪中等待",
+            "【悬梁刺股】孙敬和苏秦刻苦读书的故事"
+          ],
+          "duration": 60,
+          "description": "每天2个历史典故，出口成章"
+        },
+        {
+          "id": "knowledge_015",
+          "title": "2个历史典故",
+          "content": [
+            "【三顾茅庐】刘备三次拜访诸葛亮请其出山",
+            "【草船借箭】诸葛亮利用大雾向曹操\"借\"箭"
+          ],
+          "duration": 60,
+          "description": "每天2个历史典故，出口成章"
+        }
+      ]
+    },
+    {
+      "type": "KNOWLEDGE",
+      "category": "古诗词",
+      "tasks": [
+        {
+          "id": "knowledge_016",
+          "title": "1首绝句",
+          "content": [
+            "《绝句》杜甫",
+            "两个黄鹂鸣翠柳，一行白鹭上青天。",
+            "窗含西岭千秋雪，门泊东吴万里船。"
+          ],
+          "duration": 60,
+          "description": "每天1首古诗词，提升文化素养"
+        },
+        {
+          "id": "knowledge_017",
+          "title": "1首绝句",
+          "content": [
+            "《悯农》李绅",
+            "锄禾日当午，汗滴禾下土。",
+            "谁知盘中餐，粒粒皆辛苦。"
+          ],
+          "duration": 60,
+          "description": "每天1首古诗词，提升文化素养"
+        },
+        {
+          "id": "knowledge_018",
+          "title": "1首词",
+          "content": [
+            "《如梦令》李清照",
+            "常记溪亭日暮，沉醉不知归路。",
+            "兴尽晚回舟，误入藕花深处。"
+          ],
+          "duration": 60,
+          "description": "每天1首古诗词，提升文化素养"
+        },
+        {
+          "id": "knowledge_019",
+          "title": "1首词",
+          "content": [
+            "《渔歌子》张志和",
+            "西塞山前白鹭飞，桃花流水鳜鱼肥。",
+            "青箬笠，绿蓑衣，斜风细雨不须归。"
+          ],
+          "duration": 60,
+          "description": "每天1首古诗词，提升文化素养"
+        },
+        {
+          "id": "knowledge_020",
+          "title": "1首七言",
+          "content": [
+            "《早发白帝城》李白",
+            "朝辞白帝彩云间，千里江陵一日还。",
+            "两岸猿声啼不住，轻舟已过万重山。"
+          ],
+          "duration": 60,
+          "description": "每天1首古诗词，提升文化素养"
+        }
+      ]
+    },
+    {
+      "type": "KNOWLEDGE",
+      "category": "英语口语",
+      "tasks": [
+        {
+          "id": "knowledge_021",
+          "title": "3句日常口语",
+          "content": [
+            "How's it going? - 最近怎么样？",
+            "I'm feeling under the weather. - 我身体不太舒服。",
+            "Let's call it a day. - 今天就到这里吧。"
+          ],
+          "duration": 90,
+          "description": "每天3句地道英语口语"
+        },
+        {
+          "id": "knowledge_022",
+          "title": "3句日常口语",
+          "content": [
+            "I'm down for it. - 我很乐意。",
+            "Let's catch up sometime. - 我们找个时间聚聚吧。",
+            "I'm off the hook. - 我解脱了。"
+          ],
+          "duration": 90,
+          "description": "每天3句地道英语口语"
+        },
+        {
+          "id": "knowledge_023",
+          "title": "3句职场口语",
+          "content": [
+            "Let's circle back to that. - 我们回头再聊那个。",
+            "I'm swamped. - 我忙得不可开交。",
+            "Can you take this offline? - 这个我们私下聊。"
+          ],
+          "duration": 90,
+          "description": "每天3句地道英语口语"
+        },
+        {
+          "id": "knowledge_024",
+          "title": "3句职场口语",
+          "content": [
+            "I need to manage expectations. - 我需要管理预期。",
+            "Let's put this on the agenda. - 我们把这个列入议程。",
+            "I'm not following you. - 我没明白你的意思。"
+          ],
+          "duration": 90,
+          "description": "每天3句地道英语口语"
+        },
+        {
+          "id": "knowledge_025",
+          "title": "3句常用表达",
+          "content": [
+            "Break a leg! - 祝你好运！",
+            "Coin a phrase - 套用一句话",
+            "Cry over spilt milk - 为已经无法挽回的事哭泣"
+          ],
+          "duration": 90,
+          "description": "每天3句地道英语口语"
+        }
+      ]
+    }
+  ]
+}

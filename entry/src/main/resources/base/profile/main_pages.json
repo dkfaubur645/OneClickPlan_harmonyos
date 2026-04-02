@@ -1,0 +1,15 @@
+{
+  "src": [
+    "pages/PlanPage",
+    "pages/HomePage", 
+    "pages/PlanDetailPage",
+    "pages/AddPlanPage",
+    "pages/ProfilePage",
+    "pages/CategorySelectorPage",
+    "pages/InnovationPage",
+    "pages/FragmentCardPage",
+    "pages/HabitHeatmapPage",
+    "pages/FlexAdjustPage",
+    "pages/PlanAdaptPage"
+  ]
+}
